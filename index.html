@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIBINAGA-極簡時序 — 透明浮雕垂直時間軸桌面小工具</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #141923;
+      --border: #252d3d;
+      --text: #f1f5f9;
+      --muted: #98a2b3;
+      --emerald: #34d399;
+      --sky: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background: radial-gradient(circle at 20% 0%, #172235 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 48px 20px 80px;
+    }
+    .hero {
+      text-align: center;
+      padding: 28px 16px 40px;
+    }
+    .app-icon {
+      width: 92px;
+      height: 92px;
+      border-radius: 22px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      margin-bottom: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 36px;
+      margin: 0 0 12px;
+      letter-spacing: 0.8px;
+    }
+    .lead {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .banner {
+      width: 100%;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      margin: 26px 0 42px;
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.45);
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 42px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      color: #ffffff;
+    }
+    .card p {
+      margin: 0;
+      font-size: 13.8px;
+      color: var(--muted);
+    }
+    .privacy-strip {
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      border-radius: 16px;
+      padding: 20px 24px;
+      text-align: center;
+    }
+    .privacy-strip h2 {
+      margin: 0 0 8px;
+      font-size: 18px;
+    }
+    .privacy-strip p {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: #d6f5e8;
+    }
+    footer {
+      margin-top: 44px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+    footer a { color: var(--sky); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero">
+      <img class="app-icon" src="icon-512x512.png" alt="HIBINAGA-極簡時序 App Icon" />
+      <div><span class="tag">Android 透明浮雕桌面小工具</span></div>
+      <h1>HIBINAGA-極簡時序</h1>
+      <p class="lead">
+        讓行程像呼吸一樣自然融入您的手機桌布。整合自由拖曳頂部看板與高精準度垂直時間軸，無廣告、不追蹤、純本機讀取您的系統日曆。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#features">探索核心特色</a>
+        <a class="btn btn-ghost" href="privacy-policy.html">隱私權政策 Privacy Policy</a>
+      </div>
+    </section>
+
+    <img class="banner" src="feature-graphic-1024x500.png" alt="HIBINAGA-極簡時序 視覺橫幅" />
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>無框透明浮雕美學</h3>
+        <p>支援 0% 完全透明無底框與 360 度立體高濃度環繞陰影，無論深色、淺色或多彩攝影桌布都能清晰銳利呈現。</p>
+      </div>
+      <div class="card">
+        <h3>自由拖曳頂部看板</h3>
+        <p>時鐘、日期農曆、即時天氣與極簡電量自由拖曳擺放與縮放，並支援匯入「我的手機桌布」即時對照調色，亦可一鍵關閉變身純時間軸。</p>
+      </div>
+      <div class="card">
+        <h3>精準垂直時間軸視覺</h3>
+        <p>全天貫穿伴行條、重疊雙軌防錯位、進行中即時進度條與剩餘時間、現在點下一行程倒數、週末色彩與系統下一個鬧鐘一目瞭然。</p>
+      </div>
+      <div class="card">
+        <h3>桌面點日快速新增行程</h3>
+        <p>直接在桌面點選日期即可彈出極簡新增視窗，完整支援單日／跨多天一般行程與跨日全天行程，儲存後秒同步至桌面。</p>
+      </div>
+      <div class="card">
+        <h3>全站自訂調色與個人方案</h3>
+        <p>內建深色／淺色桌布雙預設，全站開放 HSV 與 HEX 自訂調色盤、自訂 .ttf/.otf 字型、關鍵字自動上色、重要日倒數與 JSON 完整備份還原。</p>
+      </div>
+      <div class="card">
+        <h3>免費商用氣象與極致省電</h3>
+        <p>預設使用挪威氣象局 MET Norway（CC BY 4.0）即時氣象資料，免註冊金鑰；搭配系統事件監聽與非喚醒刷新，幾乎零背景耗電。</p>
+      </div>
+    </section>
+
+    <section class="privacy-strip">
+      <h2>純淨、無廣告、隱私優先</h2>
+      <p>HIBINAGA-極簡時序無自建伺服器、無廣告與追蹤 SDK。您的日曆與鬧鐘資料僅於裝置本機讀取呈現，粗略定位為選用權限且僅於啟用自動定位天氣時透過 HTTPS 查詢預報。</p>
+      <a class="btn btn-ghost" href="privacy-policy.html">閱讀完整隱私權政策</a>
+    </section>
+
+    <footer>
+      <p>HIBINAGA-極簡時序（<code>com.yiyao.hibinaga</code>） · <a href="privacy-policy.html">隱私權政策</a></p>
+      <p>Weather data by MET Norway (CC BY 4.0) · Built with AndroidX & Jetpack Compose (Apache 2.0)</p>
+    </footer>
+  </div>
+</body>
+</html>

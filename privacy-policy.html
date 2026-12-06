@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權政策 Privacy Policy — HIBINAGA-極簡時序</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #141923;
+      --border: #252d3d;
+      --text: #eef2f8;
+      --muted: #9aa4b6;
+      --accent: #34d399;
+      --blue: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0.4px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .lang-nav {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      color: var(--blue);
+      text-decoration: none;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(96, 165, 250, 0.1);
+      border: 1px solid rgba(96, 165, 250, 0.25);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 18px;
+      color: #ffffff;
+    }
+    p, li {
+      color: #d6dde8;
+      font-size: 14.5px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 6px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    .summary-box {
+      background: rgba(52, 211, 153, 0.08);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      font-size: 14px;
+      color: #e6fff5;
+    }
+    footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12.5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">HIBINAGA-極簡時序 · com.yiyao.hibinaga</span>
+      <h1>隱私權政策 / Privacy Policy</h1>
+      <div class="meta">
+        最後更新日期 / Last Updated: 2026-12-07 ｜ 開發者 / Developer: YiYao（yiyao_0327@icloud.com）
+      </div>
+      <div class="lang-nav">
+        <a href="#zh-tw">繁體中文版</a>
+        <a href="#en-us">English Version</a>
+        <a href="index.html">返回產品介紹頁</a>
+      </div>
+    </header>
+
+    <div id="zh-tw" class="summary-box">
+      <strong>核心隱私承諾：</strong>「HIBINAGA-極簡時序」是一款純本機運作的桌面日曆時間軸小工具。本應用程式<strong>不自建雲端伺服器</strong>、<strong>不包含任何廣告或第三方追蹤分析 SDK</strong>，亦絕不販售、收集或上傳您的個人行程內容。
+    </div>
+
+    <section>
+      <h2>一、我們存取的裝置資料與使用目的</h2>
+      <ul>
+        <li><strong>讀取系統日曆（<code>READ_CALENDAR</code>）</strong>：僅於您的裝置本機讀取您選擇同步的行事曆名稱、顏色、標題、時間與地點，用於繪製桌面時間軸小工具與 App 預覽畫面。所有日曆資料僅存於裝置本機，絕不傳送至任何外部伺服器。</li>
+        <li><strong>寫入系統日曆（<code>WRITE_CALENDAR</code>）</strong>：僅在您主動點選「快速新增行程」並按下儲存時，將您輸入的新行程寫入您指定的系統行事曆帳戶。</li>
+        <li><strong>系統下一個鬧鐘（Android <code>AlarmManager</code>）</strong>：僅於裝置本機讀取系統公開的最近一筆時鐘鬧鐘時間，供顯示於時間軸對應位置；本應用程式無法亦不會讀取您其他私密鬧鐘備註。</li>
+        <li><strong>粗略定位（<code>ACCESS_COARSE_LOCATION</code>，完全選用）</strong>：本應用程式絕不請求精確定位或背景定位權限。僅當您開啟「天氣顯示」並勾選「自動定位」時，才會讀取粗略經緯度（截斷至小數點後四位），並透過 HTTPS 加密連線傳送至您所選擇的氣象服務以查詢當地即時預報。若您拒絕定位權限，仍可手動搜尋城市名稱使用天氣功能。</li>
+        <li><strong>自訂預覽桌布與字型檔（無需敏感儲存權限）</strong>：透過 Android 系統內建檔案／相片選擇器由您手動挑選單一檔案，僅複製於 App 私有沙盒目錄供本機繪製與預覽，不存取您裝置中的其他相片或檔案。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>二、第三方氣象服務與加密傳輸</h2>
+      <p>本應用程式所有網路請求皆強制採用 <strong>HTTPS（TLS）加密傳輸</strong>（<code>usesCleartextTraffic=false</code>）：</p>
+      <ul>
+        <li><strong>預設氣象來源 — 挪威氣象局 MET Norway Locationforecast 2.0</strong>：依 CC BY 4.0 授權提供全球免費氣象預報。傳送內容僅包含粗略經緯度（4 位小數）與 App 識別標頭，不包含任何個人身分、裝置識別碼或行程資訊。</li>
+        <li><strong>進階選用氣象來源 — OpenWeatherMap</strong>：僅在您手動切換並自行填入個人 API Key 時，才會向 OpenWeatherMap 請求預報資料。</li>
+        <li><strong>城市搜尋</strong>：採用 Android 系統內建 <code>Geocoder</code> 地理編碼服務，不依賴額外追蹤 API。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>三、資料保存、備份與刪除</h2>
+      <ul>
+        <li>所有外觀方案、顏色、座標排版與偏好設定僅儲存於您的裝置本機。</li>
+        <li>若您使用「匯出設定備份」功能，產生的 JSON 備份檔完全由您自行保管與決定存放位置。</li>
+        <li>您隨時可於 Android 系統「設定 → 應用程式 → HIBINAGA-極簡時序 → 權限」撤銷日曆或定位授權，或透過「清除儲存空間」／解除安裝本應用程式，立即完整刪除所有本機設定與快取。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>四、兒童隱私權</h2>
+      <p>本應用程式不針對 13 歲以下（或當地法定年齡以下）兒童設計，亦不會刻意蒐集兒童的任何個人資料。</p>
+    </section>
+
+    <section>
+      <h2>五、政策修訂與聯絡方式</h2>
+      <p>若本隱私權政策因功能更新或法規調整而修訂，我們將於本頁面與應用程式內「關於與隱私權政策」同步更新生效日期。</p>
+      <p>如對本政策或資料處理方式有任何疑問，請聯絡開發者：<code>[請替換為您的聯絡信箱，例如 support@yourdomain.com]</code></p>
+    </section>
+
+    <hr style="border: 0; border-top: 1px solid var(--border); margin: 36px 0;" />
+
+    <div id="en-us" class="summary-box">
+      <strong>Core Privacy Commitment:</strong> HIBINAGA (<code>com.yiyao.hibinaga</code>) is a local-first minimalist calendar timeline widget. We operate <strong>no backend servers</strong>, include <strong>no ads or third-party analytics/tracking SDKs</strong>, and never collect, sell, or upload your calendar events.
+    </div>
+
+    <section>
+      <h2>1. Data Accessed & Purpose</h2>
+      <ul>
+        <li><strong>Calendar Read/Write (<code>READ_CALENDAR</code>, <code>WRITE_CALENDAR</code>)</strong>: Used strictly on-device to render your calendar events on the home-screen timeline widget and to save new events you manually create via the Quick Add modal. Calendar content never leaves your device.</li>
+        <li><strong>Approximate Location (<code>ACCESS_COARSE_LOCATION</code>, Optional)</strong>: We never request precise or background location. Only when you enable Weather and turn on Auto-Location, approximate coordinates (truncated to 4 decimal places) are sent ephemerally over HTTPS to the selected weather provider (MET Norway by default, or OpenWeatherMap if you supply your own API key) solely to fetch weather forecasts. You may disable location access at any time and search for a city manually.</li>
+        <li><strong>System Next Alarm</strong>: Read locally via Android's public <code>AlarmManager.nextAlarmClock</code> API solely to display your upcoming alarm time on the timeline.</li>
+        <li><strong>Custom Preview Wallpaper & Fonts</strong>: Imported via Android's system document/photo picker without broad storage permissions, and stored strictly in the app's private local storage.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Security, Deletion & User Control</h2>
+      <ul>
+        <li>All external weather requests use mandatory HTTPS encryption (cleartext traffic is disabled).</li>
+        <li>You may revoke permissions at any time in Android System Settings, or clear app storage / uninstall the app to permanently remove all local preferences, themes, and caches.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Third-Party Attribution & Contact</h2>
+      <p>Default weather data is provided by <strong>MET Norway</strong> (Locationforecast 2.0, licensed under CC BY 4.0). Open-source components (AndroidX, Jetpack Compose, Material 3) are used under the Apache License 2.0.</p>
+      <p>For privacy inquiries, please contact: <code>[Replace with your developer email, e.g., support@yourdomain.com]</code></p>
+    </section>
+
+    <footer>
+      &copy; 2026 HIBINAGA-極簡時序 · Weather data by MET Norway (CC BY 4.0)
+    </footer>
+  </div>
+</body>
+</html>
